@@ -33,6 +33,7 @@ Conditions: Light drizzle
 Temperature: 10.6 °C
 Wind: 18.4 km/h
 Humidity: 92 %
+
 ```
 
 ## How it works
