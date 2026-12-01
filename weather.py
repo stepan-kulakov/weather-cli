@@ -61,7 +61,7 @@ def get_current_weather(latitude: float, longitude: float) -> dict:
         params={
             "latitude": latitude,
             "longitude": longitude,
-            "current": "temperature_2m,wind_speed_10m,weather_code",
+            "current": "temperature_2m,wind_speed_10m,weather_code,relative_humidity_2m",
         },
         timeout=TIMEOUT_SECONDS,
     )
@@ -90,7 +90,7 @@ def main() -> None:
     print(f"Conditions: {describe_weather(current['weather_code'])}")
     print(f"Temperature: {current['temperature_2m']} °C")
     print(f"Wind: {current['wind_speed_10m']} km/h")
-
+    print(f"Humidity: {current['relative_humidity_2m']} %")
 
 if __name__ == "__main__":
     main()
